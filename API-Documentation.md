@@ -1,0 +1,4 @@
+Datajet's discovery platform helps your users find content they love through personalized search and recommendation APIs. To make use of the search and recommendation APIs the discovery platform needs product as well as usage data.
+
+
+(https://dl.dropboxusercontent.com/s/mko14unmr9ch9c5/2015-07-27%20at%2016.15.png!)[Dataflows]
