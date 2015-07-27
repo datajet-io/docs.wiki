@@ -2,6 +2,11 @@ Datajet's discovery platform helps your users find content they love through per
 
 # APIs
 ## Data
+
+Product data is the basic building block of the discovery platform, it refers to entities returned in the search and recommendation APIs. Typical product data is title, brand, image or category of a product.
+
+Usage data augments product data by adding information about a user's interaction with a product. Usage data can include but is not limited to events such as purchases, views, likes or adding a product to a cart.
+
 ##### a. Import
 
 Product and usage data is imported into the discovery platform using the following endpoint:
@@ -9,11 +14,11 @@ Product and usage data is imported into the discovery platform using the followi
 `GET http(s)://pond.datajet.io/1.0/log?key=<your-authorization-key>&p=<URL-encoded JSON payload>`
 
 * your-authorization-key: Your authentication key 
-* p: Arbitrary data in JSON format. Must be URL-encoded.
+* p: Arbitrary payload in JSON format. Must be URL-encoded.
 
-CORS is supported, allowing data import using Javascript tags for websites.
+CORS is supported, allowing data import using Javascript tags on websites.
 
-Example payload:
+Example payload before URL-encoding:
 
 ```json
 {
@@ -58,6 +63,8 @@ You can retrieve the imported usage data using the following endpoint:
 * your-authorization-key: Your authentication key. Note: Different from authorization key for importing data.
 * from: Return all data that has been imported since `<unix-timestamp-in-ms>`
 * until (optional): Return all data that has been imported prior to `<unix-timestamp-in-ms>`
+
+Product data is only exposed through the search and recommendation APIs.
 
 ## Search
 ##### 1. Catalog
