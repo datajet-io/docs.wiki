@@ -13,4 +13,11 @@ Datajet's discovery platform helps your users find content they love through per
 ### a. Import
 ### b. Export
 ## Search
+1. Catalog
+2. Instant Search
+3. Guided Search
 ## Recommendation
+1. Products
+2. Most Viewed
+3. Bestsellers
+4. Special Deals for You
