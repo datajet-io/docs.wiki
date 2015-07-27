@@ -3,19 +3,67 @@ Datajet's discovery platform helps your users find content they love through per
 # APIs
 ## Data
 
-**Product data**
-
-Refers to entities returned in the search and recommendation APIs. Typical product data is title, brand, image or category of a product.
-
-**Usage data**
-
-Augments product data by adding information about a user's interaction with a product. Usage data can include but is not limited to events such as purchases, views, likes or adding a product to a cart.
-
 #### a. Import
 
 **Product data**
 
+Refers to entities returned in the search and recommendation APIs. Typical product data is title, brand, image or category of a product.
+
+`curl -XPOST  -H "Content-Type: application/json" http://hawk.euw.datajet.io/v1/product/?key=<your-key> -d ' 
+[
+{
+  "id": "<id>",
+  "title": "<title>",
+  "brand": "<brand>",
+  "attributes": {
+    "attr1": []
+  },
+  "price": {
+    "current": 1,
+    "previous": 2,
+    "currency": "usd"
+  },
+  "sold_count": 1,
+  "stock_count": 2,
+  "custom_score": 0.5,
+  "seller": {
+    "id": "abc",
+    "rating": 4.5,
+    "reviews_count": 4
+  },
+  "sku": "<sku>",
+  "skus": [
+    "sku1",
+    "sku2"
+  ],
+  "categories": [
+    [
+      {
+        "id": "<category-id>",
+        "name": "<category-name>",
+        "slug": "<category-slug>"
+      }
+    ],
+    [
+      {
+        "id": "<category-id>",
+        "name": "<category-name>",
+        "slug": "<category-slug>"
+      }
+    ]
+  ],
+  "published_at": <timestamp-milliseconds>
+},
+{
+ "id": "<other id>",
+  "title": "<other title>",
+  ...
+}
+]`
+
 **Usage data**
+
+Augments product data by adding information about a user's interaction with a product. Usage data can include but is not limited to events such as purchases, views, likes or adding a product to a cart.
 
 `GET http(s)://pond.datajet.io/1.0/log?key=<your-authorization-key>&p=<URL-encoded JSON payload>`
 
