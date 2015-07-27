@@ -4,12 +4,13 @@ Datajet's discovery platform helps your users find content they love through per
 
 
 #Getting started
-## 1. Importing data
-## 2. Retrieving searches
-## 3. Retrieving recommendations
+1. Importing data
+2. Retrieving searches
+3. Retrieving recommendations
 
 # APIs
-## 1. Data
+## Data
 ### a. Import
 ### b. Export
-
+## Search
+## Recommendation
