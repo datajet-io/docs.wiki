@@ -68,8 +68,8 @@ curl -XPOST  -H "Content-Type: application/json" http://hawk.euw.datajet.io/v1/p
 Augments product data by adding information about a user's interaction with a product. Usage data can include but is not limited to events such as purchases, views, likes or adding a product to a cart.
 
 ```bash
-`curl -XGET "https://pond.datajet.io/1.0/log?key=<your-authorization-key>&p=<URL-encoded JSON payload>"`
-
+curl -XGET "https://pond.datajet.io/1.0/log?key=<your-authorization-key>&p=<URL-encoded JSON payload>"
+```
 * your-authorization-key: Your authentication key 
 * p: Arbitrary payload in JSON format. Must be URL-encoded.
 
@@ -110,12 +110,14 @@ Example payload before URL-encoding:
 
 Product and usage data can be also imported by adding the following endpoint as [callback URL in Adjust](https://docs.adjust.com/en/callbacks/): 
 
-`GET http(s)://pond.datajet.io/1.0/log/adjust?key1=value&key2=value`
+`https://pond.datajet.io/1.0/log/adjust?key1=value&key2=value`
 
 #### b. Export
 You can retrieve the imported usage data using the following endpoint:
 
-`GET http(s)://pump.datajet.io/dump?key=<your-authorization-key>&from=<unix-timestamp-in-ms>&to=<unix-timestamp-in-ms>`
+```bash
+curl -XGET "https://pump.datajet.io/1.0/dump?key=<your-authorization-key>&from=<unix-timestamp-in-ms>&to=<unix-timestamp-in-ms>"
+```
 
 * your-authorization-key: Your authentication key. Note: Different from authorization key for importing data.
 * from: Return all data that has been imported since `<unix-timestamp-in-ms>`
@@ -127,12 +129,12 @@ Product data is only exposed through the search and recommendation APIs.
 #### 1. Catalog
 
 
-##### 2. Instant Search
-##### 3. Guided Search
+#### 2. Instant Search
+#### 3. Guided Search
 
 ## Recommendation
-##### 1. Products
-##### 2. Most Viewed
-##### 3. Bestsellers
-##### 4. Best Deals
-##### 5. Special Deals for You
+#### 1. Products
+#### 2. Most Viewed
+#### 3. Bestsellers
+#### 4. Best Deals
+#### 5. Special Deals for You
