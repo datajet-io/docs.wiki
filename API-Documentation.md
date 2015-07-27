@@ -67,7 +67,8 @@ curl -XPOST  -H "Content-Type: application/json" http://hawk.euw.datajet.io/v1/p
 
 Augments product data by adding information about a user's interaction with a product. Usage data can include but is not limited to events such as purchases, views, likes or adding a product to a cart.
 
-`GET http(s)://pond.datajet.io/1.0/log?key=<your-authorization-key>&p=<URL-encoded JSON payload>`
+```bash
+`curl -XGET "https://pond.datajet.io/1.0/log?key=<your-authorization-key>&p=<URL-encoded JSON payload>"`
 
 * your-authorization-key: Your authentication key 
 * p: Arbitrary payload in JSON format. Must be URL-encoded.
