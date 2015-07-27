@@ -7,7 +7,7 @@ Datajet's discovery platform helps your users find content they love through per
 
 **Product data**
 
-Refers to entities returned in the search and recommendation APIs. Typical product data is title, brand, image or category of a product.
+Refers to entities returned in the search and recommendation APIs. Typical product data contains the title, brand, image or category of a product.
 
 ```bash
 curl -XPOST  -H "Content-Type: application/json" http://hawk.euw.datajet.io/v1/product/?key=<your-key> -d ' 
