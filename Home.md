@@ -12,4 +12,4 @@ All API requests must be authenticated by providing the URL parameter `key`
 
 ##### Miscellaneous 
 
-Using the `size` URL parameter the number of returned products in an result can be limited. Limiting results, e.g. on small displays, is highly encouraged.
+Using the `size` URL parameter the number of returned products in an result can be limited. Limiting results if the number of displayed items is fixed is highly encouraged for performance reasons.
