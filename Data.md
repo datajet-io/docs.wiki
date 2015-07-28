@@ -4,7 +4,7 @@
 
 #### a. Import
 
-**<a name="prddata">Products</a>**
+**<a name="prddata">Product data</a>**
 
 Refers to entities returned in the search and recommendation APIs. Typical product data contains the title, brand, image or category of a product.
 
