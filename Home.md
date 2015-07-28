@@ -6,8 +6,10 @@ Datajet's discovery platform helps your users find content they love through our
 * Import behavioural data via our data API
 * Add any of our search or feed APIs to your app or website
 
+##### Authentication
 
-#####Common URL parameters for all API endpoints
+All API requests must be authenticated by providing the URL parameter `key`
 
-* `key` : Represents your authentication key
-* `size` : Limit the number of returned products. For example, if the canvas to render results is limited like on mobile devices, the number returned items must be limited to be preserve bandwidth and performance on the back-end.
+##### Miscellaneous 
+
+Using the `size` URL parameter the number of returned products in an result can be limited. Limiting results, e.g. on small displays, is highly encouraged.
