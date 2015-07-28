@@ -62,7 +62,7 @@ curl -XPOST  -H "Content-Type: application/json" http://hawk.euw.datajet.io/v1/p
 ]
 ```
 
-**<a name="udata">Behavoiral data</a>**
+**<a name="udata">Behavioral data</a>**
 
 Augments product data by adding information about a user's interaction with a product. Usage data can include but is not limited to events such as purchases, views, likes or adding a product to a cart.
 
