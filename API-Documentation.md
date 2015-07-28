@@ -1,11 +1,18 @@
 Datajet's discovery platform helps your users find content they love through personalized search and recommendation APIs. To make use of the search and recommendation APIs the discovery platform needs product as well as usage data.
 
-# APIs
-## Data
+# API Overview
+
+1. [Data import](#data)
+    * [Product](#prddata)
+    * [Usage](#udata)
+    * [Adjust support](#adjust)
+2. [Data export](#dataexport)
+
+##<a name="data">1. Data</a>
 
 #### a. Import
 
-**Product data**
+**<a name="prddata">Product data</a>**
 
 Refers to entities returned in the search and recommendation APIs. Typical product data contains the title, brand, image or category of a product.
 
@@ -63,7 +70,7 @@ curl -XPOST  -H "Content-Type: application/json" http://hawk.euw.datajet.io/v1/p
 ]
 ```
 
-**Usage data**
+**<a name="udata">Usage data</a>**
 
 Augments product data by adding information about a user's interaction with a product. Usage data can include but is not limited to events such as purchases, views, likes or adding a product to a cart.
 
@@ -106,13 +113,14 @@ Example payload before URL-encoding:
 }
 ```
 
-**Import via Adjust**
+**<a name="adjust">Import via Adjust</a>**
 
 Product and usage data can be also imported by adding the following endpoint as [callback URL in Adjust](https://docs.adjust.com/en/callbacks/): 
 
 `https://pond.datajet.io/1.0/log/adjust?key1=value&key2=value`
 
-#### b. Export
+####<a name="dataexport">b. Export</a>
+
 You can retrieve the imported usage data using the following endpoint:
 
 ```bash
