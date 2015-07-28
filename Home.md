@@ -3,6 +3,6 @@ Datajet's discovery platform helps your users find content they love through per
 # API Overview
 
 1. [Data import](#data)
-    * [Product](#prddata)
-    * [Usage](#udata)
-    * [Adjust support](#adjust)
+    * [Product data](#prddata)
+    * [Behavioral data](#udata)
+    * [Adjust data](#adjust)
