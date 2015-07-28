@@ -4,7 +4,7 @@
 
 #### a. Import
 
-**<a name="prddata">Product data</a>**
+**<a name="prddata">Products</a>**
 
 Refers to entities returned in the search and recommendation APIs. Typical product data contains the title, brand, image or category of a product.
 
@@ -62,7 +62,7 @@ curl -XPOST  -H "Content-Type: application/json" http://hawk.euw.datajet.io/v1/p
 ]
 ```
 
-**<a name="udata">Usage data</a>**
+**<a name="udata">Behavoiral data</a>**
 
 Augments product data by adding information about a user's interaction with a product. Usage data can include but is not limited to events such as purchases, views, likes or adding a product to a cart.
 
