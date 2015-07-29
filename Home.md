@@ -16,4 +16,6 @@ Using the `size` URL parameter the number of returned products in an result can 
 
 ##### How it works
 
+Datajet's discovery platform works by analyzing your offered products and how your users interact with them:
+
  ![](https://raw.githubusercontent.com/datajet-io/docs/master/datajet.png)
