@@ -16,4 +16,4 @@ Using the `size` URL parameter the number of returned products in an result can 
 
 ##### How it works
 
- ![](https://raw.githubusercontent.com/datajet-io/docs/master/datajet.svg)
+ ![](https://raw.githubusercontent.com/datajet-io/docs/master/datajet.png)
