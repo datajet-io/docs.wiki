@@ -21,11 +21,11 @@ and interval type:
 * int_1h
 
 ### Most searched queries with ctr
-/1.0/top-searches?key=<admin_key>
+`/1.0/top-searches?key=<admin_key>`
 
 Returns most searched queries (with ctr) for the last 24h.
 
 ### Unsuccessful queries
-/1.0/unsuccessful-searches?key=<admin_key>
+`/1.0/unsuccessful-searches?key=<admin_key>`
 
 Returns most searched queries that did not return any results.
