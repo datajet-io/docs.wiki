@@ -16,7 +16,7 @@ Using the `size` URL parameter the number of returned products in an result can 
 
 ##### How it works
 
-We find content your users love by analyzing the products you offer as well as how they interact it. What are popular products? Does the user prefer a certain brand?
+We find content your users love by analyzing the products you offer as well as how they interact it. For example, what are popular products? Does the user prefer a certain brand?
 
 Here's a technical overview:
 
