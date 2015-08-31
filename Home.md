@@ -8,7 +8,7 @@ Datajet's real-time discovery platform helps your users find content they love t
 
 ##### Authentication
 
-All API requests must be authenticated using your authentication key. It must be passed as URL parameter `key` in every requests.
+All API requests must be authenticated using your authentication key. It must be passed as URL parameter `key` in every request.
 
 ##### Miscellaneous 
 
