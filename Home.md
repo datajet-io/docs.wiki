@@ -2,8 +2,8 @@ Datajet's real-time discovery platform helps your users find content they love t
 
 #####How to integrate
 
-* Import your product data using our data API
-* Import behavioural data using our data API
+* Import your product data using our [data API](https://github.com/datajet-io/docs/wiki/1.-Data)
+* Import behavioural data using our [data API](https://github.com/datajet-io/docs/wiki/1.-Data)
 * Add any of our search or feed APIs to your app or website
 
 ##### Authentication
