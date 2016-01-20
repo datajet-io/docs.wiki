@@ -14,7 +14,7 @@ All API requests must be authenticated using your authentication key. It must be
 
 Region
 
-Our services are served from the following regions:
+Some of our services require you to specify a region, denoted by the `<region>` placeholder. The following regions are available:
 
 - US West: Use `usw` as region parameter
 - South America East: Use `sae` as region parameter
