@@ -10,9 +10,25 @@ Datajet's real-time discovery platform helps your users find content they love t
 
 All API requests must be authenticated using your authentication key. It must be passed as URL parameter `key` in every request.
 
-##### Miscellaneous 
+##### Common Parameters 
+
+Region
+
+Our services are served from the following regions:
+
+- US West: Use `usw` as region parameter
+- South America East: Use `sae` as region parameter
+- South East Asia: Use `apse` as region parameter
+- Europe West: Use `euw` as region parameter
+
+It is highly recommended to pick the region closest to you to minimize network latency.
+
+
+Size
 
 Using the `size` URL parameter the number of returned items in an result can be limited. Limiting results if the number of displayed items is fixed is highly encouraged for performance reasons.
+
+
 
 ##### How it works
 
