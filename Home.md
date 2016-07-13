@@ -1,4 +1,4 @@
-Datajet's real-time discovery platform helps your users find content they love through our personalized search and feed APIs. To make use of the search and feed APIs the discovery platform needs product as well as behavioural data.
+Datajet's real-time discovery platform helps your users find content they love through our personalized search and merchandize APIs. To deliver highly relevant content, our platform needs data about your products and inventory as well as behavioural data.
 
 #####How to integrate
 
