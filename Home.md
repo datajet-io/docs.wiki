@@ -16,7 +16,7 @@ Region
 
 Some of our services require you to specify a region, denoted by the `<region>` placeholder. The following regions are available:
 
-- US West: Use `usw` as region parameter
+- US East: Use `use` as region parameter
 - South America East: Use `sae` as region parameter
 - South East Asia: Use `apse` as region parameter
 - Europe West: Use `euw` as region parameter
