@@ -21,7 +21,7 @@ Some of our services require you to specify a region, denoted by the `<region>` 
 - South East Asia: Use `apse` as region parameter
 - Europe West: Use `euw` as region parameter
 
-It is highly recommended to pick the region closest to you to minimize network latency.
+It is highly recommended to pick the region closest to your customer base to minimize network latency.
 
 
 Size
