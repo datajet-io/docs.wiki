@@ -32,6 +32,19 @@ Size
 
 Using the `size` URL parameter the number of returned items in an result can be limited. Limiting results if the number of displayed items is fixed is highly encouraged for performance reasons.
 
+#### Error handling
+The API follows HTTP standard [status codes](http://www.restapitutorial.com/httpstatuscodes.html) in reporting success/error status for a request. A caller should check the status code after any request to determine the status of it.
+
+Here are some common codes and possible reasons of an error along with the resolution path:
+
+ * `400 Client Error` the request payload is not valid(either malformed or mandatory fields are not set, etc.). Make sure the request body meets all requirements.
+ * `401 Unauthorised` a handler requires authentication key that was not provided or failed to pass. Check the API key.
+ * `429 Too Many Requests` a quota for the particular key has been exceeded. Decrease request rate.
+ * `503 Service Unavailable` a service is overloaded atm. Do a retry later on and/or decrease the load if this is possible.
+ 
+In case of an error the API might include a json payload with the additional explanation:
+`{"status": "error", "message": "error message"}`
+
 ### Quick Start
 
 In this example we're adding products to the datajet platform and search for them after importing.
