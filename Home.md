@@ -8,7 +8,7 @@ You can find a [quick start guide](#quick-start) at the bottom of this page.
 
 * Import your product data using our [data API](https://github.com/datajet-io/docs/wiki/1.-Data)
 * Import behavioural data using our [data API](https://github.com/datajet-io/docs/wiki/1.-Data)
-* Add any of our [search](https://github.com/datajet-io/docs/wiki/2.-Search) or [merchandising APIs](https://github.com/datajet-io/docs/wiki/3.-Merchandising) to your app or website
+* Add any of our [search](https://github.com/datajet-io/docs/wiki/3.-Search) or [merchandising APIs](https://github.com/datajet-io/docs/wiki/4.-Merchandising) to your app or website
 
 ##### Authentication
 
@@ -412,4 +412,4 @@ which returns
 
 ```
 
-Faceting on the attribute returns you all the different values of ```ingredients``` in the response in the ```facet``` field, including frequency of occurrences in your data. You can then use ```filter``` to limit the results to a particular type, e.g. when the user ticks / unticks specific facet values in the search user interface. Check our [search](https://github.com/datajet-io/docs/wiki/2.-Search) docs for other possibilties to customize searches.
+Faceting on the attribute returns you all the different values of ```ingredients``` in the response in the ```facet``` field, including frequency of occurrences in your data. You can then use ```filter``` to limit the results to a particular type, e.g. when the user ticks / unticks specific facet values in the search user interface. Check our [search](https://github.com/datajet-io/docs/wiki/3.-Search) docs for other possibilties to customize searches.
